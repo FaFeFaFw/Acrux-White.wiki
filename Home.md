@@ -66,10 +66,10 @@ The avatar will be modeled after the [Blooming Marvelous Flower Lamp](https://ww
 
 ## Equipment Required
 
-- Thingy:52 board for air quality measurement.
+- Thingy:52 board for collecting sensor data to measure air quality.
 - Various environmental sensors (possible addition)
-- Servo motors for the mechanical avatar.
-- Development boards and prototyping materials.
+- Servo motor + mechanical flower avatar.
+- Development boards (nRF52DK board + Arduino uno) and prototyping materials.
 
 ## Team Member List and Roles
 
