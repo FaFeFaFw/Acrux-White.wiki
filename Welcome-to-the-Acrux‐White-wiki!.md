@@ -1,5 +1,3 @@
-Welcome to the Acrux-White wiki!
-
 # Co2 Indoor Air Quality Mechanical Plant Avatar Project Overview
 
 ## Project and Scenario Description
