@@ -81,3 +81,6 @@ This project allows for collaboration between a maximum of two team members, wit
 #### Shamsuddoha Shameem and Fan Yang
 
 Fan Yang is responsible for programming the Thingy:52 board using Zephyr. She is also responsible for ensuring that the sensor data can be received to the base node (nRF52DK board) via Bluetooth. Shamsuddoha is responsible for creating a dashboard/UI to control the system. He will ensure that the mechanical plant is controlled by the dashboard and the dashboard can update based on the AQI (air quality index) collected. He will ensure that the base node can communicate to the dashboard and process it to update the mechanical flower actuation. They will both work together to establish a communication protocol which will be implemented on both boards as well the controller to update the flower. The progress will be logged and changes will be made as the project progresses.
+
+## Message protocol diagram
+![](file://wsl.localhost/Ubuntu/root/csse4011/prac2/Diagrams/Message%20Protocol.pdf)
