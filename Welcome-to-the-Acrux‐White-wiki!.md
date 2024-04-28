@@ -45,7 +45,7 @@ The avatar will be modeled after the [Blooming Marvelous Flower Lamp](https://ww
 
 - *Hamming Code:* Incorporated to detect and correct any errors in data transmission, increasing the reliability of the system in delivering accurate air quality readings.
 
-## DIKW Pyramid for the Co2 Indoor Air Quality Project
+## DIKW Pyramid
 
 *Data:* Raw sensor readings including CO2 levels, light intensity, and color.
 
