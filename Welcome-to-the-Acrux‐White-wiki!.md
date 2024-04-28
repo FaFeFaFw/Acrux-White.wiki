@@ -1,8 +1,8 @@
-# Co2 Indoor Air Quality Mechanical Plant Avatar Project Overview
+# Co.2 : Indoor Air Quality - Mechanical Plant Avatar Project Overview
 
 ## Project and Scenario Description
 
-Chosen Project: *Co2 Indoor Air Quality Mechanical Plant Avatar*
+Chosen Project: *Co.2 : Indoor Air Quality - Mechanical Plant Avatar*
 
 Project Description: This project focuses on visualizing indoor air quality through a mechanical plant avatar. The avatar's physical state will change in real-time to reflect air quality readings taken by the Thingy:52. Utilizing at least three environmental sensors, the mechanical avatar will serve as a dynamic indicator of air quality.
 
