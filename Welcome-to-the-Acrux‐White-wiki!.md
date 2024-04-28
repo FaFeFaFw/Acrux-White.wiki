@@ -29,7 +29,12 @@ The avatar will be modeled after the [Blooming Marvelous Flower Lamp](https://ww
 *Mechanical Avatar:*
 
 - Actuators to open/close petals based on air quality.
-- Integration with the Thingy:52 for real-time data processing and actuation.
+- Integration with the nRF52DK board for real-time data processing and actuation.
+
+*User interface:*
+
+- Dashboard will be provided to control the system (i.e. adding or removing sensor data, monitoring the status of mechanical flower).
+- Integration with the nRF52DK board for collecting data or controlling the system.
 
 ## Algorithms
 
