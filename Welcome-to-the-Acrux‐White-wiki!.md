@@ -84,3 +84,8 @@ Fan Yang is responsible for programming the Thingy:52 board using Zephyr. She is
 
 ## Message protocol diagram
 ![Message protocol](https://github.com/FaFeFaFw/Acrux-White/blob/main/Diagrams/Message%20protocol.png)
+
+
+## DIKW Pyramid
+
+![DIKW Pyramid](https://github.com/FaFeFaFw/Acrux-White/blob/main/Diagrams/DIKW%20Pyramid.png)
