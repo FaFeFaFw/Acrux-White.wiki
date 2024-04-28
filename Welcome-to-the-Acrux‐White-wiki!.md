@@ -49,11 +49,11 @@ The avatar will be modeled after the [Blooming Marvelous Flower Lamp](https://ww
 
 *Data:* Raw sensor readings including CO2 levels, light intensity, and color.
 
-*Information:* Processed data providing an air quality index.
+*Information:* Processed data providing an air quality index (AQI).
 
-*Knowledge:* Insights into the air quality trend and its correlation with environmental factors.
+*Knowledge:* Insights into the air quality trend and its correlation with environmental factors (e.g., peak pollution hours, seasonal trend, etc.).
 
-*Wisdom:* Strategies to improve air quality based on the trends observed and knowledge gained.
+*Wisdom:* Strategies to improve air quality based on the trends observed and knowledge gained (e.g., adjusting ventilation, environmental awareness, etc.).
 
 ## Progress and Milestones
 
