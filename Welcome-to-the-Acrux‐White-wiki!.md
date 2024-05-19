@@ -17,7 +17,7 @@ The avatar will be modeled after the [Blooming Marvelous Flower Lamp](https://ww
 2. *Response Time:* The speed at which the mechanical plant avatar responds to changes in air quality data.
 3. *System Reliability:* The mechanical and electronic system's consistency in operating without failure over time.
 4. *User Interaction:* The ease of use and intuitiveness of the dashboard or mobile app for monitoring and controlling the system.
-5. *Energy Efficiency:* Minimizing the power consumption of the mechanical avatar and the monitoring system.
+5. *Data Transmission Efficiency:* Ensuring reliable and efficient BLE communication for sensor data transmission from the Thingy52 to the PC and from the PC to the nRF board.
 
 ## System Integration
 
