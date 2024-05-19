@@ -90,7 +90,7 @@ Fan Yang is responsible for programming the Thingy:52 board using Zephyr. She is
 
 ![DIKW Pyramid](https://github.com/FaFeFaFw/Acrux-White/blob/main/Diagrams/DIKW%20Pyramid.png)
 
-##  Technical issues!! Not fixed yet
+##  Technical issues
 When integrating BLE functionality with servo motor control on an nRF52840 dk using the Zephyr, an issue was observed where the servo motor stops working (really slow) when the BLE is enabled and actively advertising. This issue does not occur when the servo motor control operates independently without the BLE functionality.
 Possible Causes
 Resource Conflicts: Both BLE and PWM control might be competing for hardware resources such as timers or interrupts, causing conflicts.
