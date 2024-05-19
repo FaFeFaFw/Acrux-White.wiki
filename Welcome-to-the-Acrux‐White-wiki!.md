@@ -13,11 +13,12 @@ The avatar will be modeled after the [Blooming Marvelous Flower Lamp](https://ww
 
 ## Key Performance Indicators
 
-1. *Sensor Data Accuracy:* Ensuring that the environmental sensors provide precise readings of the air quality.
-2. *Response Time:* The speed at which the mechanical plant avatar responds to changes in air quality data.
-3. *System Reliability:* The mechanical and electronic system's consistency in operating without failure over time.
-4. *User Interaction:* The ease of use and intuitiveness of the dashboard or mobile app for monitoring and controlling the system.
-5. *Data Transmission Efficiency:* Ensuring reliable and efficient BLE communication for sensor data transmission from the Thingy52 to the PC and from the PC to the nRF board.
+1.	Sensor Accuracy and Integrity (Thingy52): Ensure that 90% of sensor data from Thingy52 is within the acceptable range by comparing with a calibrated reference device.
+2.	Web Page Construction and Interface: Ease of use and intuitiveness of the dashboard for monitoring system.
+3.	Data Transmission Efficiency (BLE): Ensure 80% of data packets are transmitted successfully between Thingy52, PC, and nRF board within 3 seconds.
+4.	System Reliability: Maintain system uptime at over 90% with no equipment failures.
+5.	AQI Responsiveness: Ensure the mechanical flower responds to AQI changes within 10 seconds. 
+
 
 ## System Integration
 
